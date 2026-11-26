@@ -5,4 +5,4 @@ compatibility_date = "2026-11-26"
 [[d1_databases]]
 binding = "DB"
 database_name = "fitia-db"
-database_id = "PREENCHER_DEPOIS"
+database_id = "0a23ee80-c64b-454e-ac5b-cdcaef86e832"
